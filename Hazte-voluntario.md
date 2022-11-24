@@ -1,2 +1,2 @@
-![FUNDACION HAZTE VOLUNTARIO SS1](https://user-images.githubusercontent.com/46499073/203853451-9265a5fc-87fa-4e2f-b6df-8e5c2b5f18cf.png)
-![FUNDACION HAZTE VOLUNTARIO SS2](https://user-images.githubusercontent.com/46499073/203853455-4977f3c4-2d1c-40bd-9551-4effafe2d577.png)
+![FUNDACION HAZTE VOLUNTARIO SS1](https://user-images.githubusercontent.com/46499073/203854621-9398eb86-fa4f-4e39-ae9f-a86398eaedeb.png)
+![FUNDACION HAZTE VOUNTARIO SS2](https://user-images.githubusercontent.com/46499073/203854627-2fb9fab1-39d4-48e5-82e7-48f5295291a2.png)
