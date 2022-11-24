@@ -1,2 +1,2 @@
-![FUNDACION CONTACTANOS SS1](https://user-images.githubusercontent.com/46499073/203853311-157fb185-2ee5-4048-b851-178b782f6a96.png)
-![FUNDACION CONTACTANOS SS2](https://user-images.githubusercontent.com/46499073/203853315-47aaad50-2d42-44dd-8db3-30a48f2efa56.png)
+![FUNDACION CONTACTANOS SS1](https://user-images.githubusercontent.com/46499073/203854546-7bc51820-9511-4d2e-81d7-5a45dd38dbda.png)
+![FUNDACION CONTACTANOS SS2](https://user-images.githubusercontent.com/46499073/203854549-fec34ec4-7b91-496a-a192-a2fffa5a251a.png)
